@@ -2,7 +2,6 @@
  * Load Smart Device Version
  */
 
-`//version mobile`
 `add_filter('template_include', 'load_custom_template');`
 `function load_custom_template($template) {`
   `if( wp_is_mobile() && is_front_page() && is_page_template( 'template-home.php' )) {`
